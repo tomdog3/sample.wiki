@@ -1,3 +1,5 @@
+[[READMEへ戻る|https://github.com/tomdog3/sample/blob/master/README.md]]
+
 ##  キャプチャ
 ### 画面
 * [[ログイン画面|ログイン画面]]
@@ -8,5 +10,3 @@
 * [[Redis_log|Redis_log]]
 * [[Supervisor|Supervisor]]
 * [[Kibana|Kibana]]
-
-  [[README|https://github.com/tomdog3/sample/blob/master/README.md]]
