@@ -8,6 +8,4 @@ nginx+php-fpm起動確認
 起動確認
 ![2018-02-01 20 29 42](https://user-images.githubusercontent.com/34684487/35676328-af80e1a0-078e-11e8-9d96-7e9e0c98fab5.png)
 
-
-ログイン画面
 ![2018-02-01 20 30 31](https://user-images.githubusercontent.com/34684487/35676350-ca980112-078e-11e8-8f0a-f0a88a308f06.png)
