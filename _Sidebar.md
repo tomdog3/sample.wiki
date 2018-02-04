@@ -10,3 +10,5 @@
 * [[Redis_log|Redis_log]]
 * [[Supervisor|Supervisor]]
 * [[Kibana|Kibana]]
+* [[phpmd,phpcpd,PHP Unit等|phpmd,phpcpd,PHP Unit等]]
+* [[nginx php fastcgi|nginx php fastcgi]]
