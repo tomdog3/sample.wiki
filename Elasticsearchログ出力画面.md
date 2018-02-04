@@ -1,4 +1,4 @@
-Elasticserachデータ
+Elasticserachデータ  
 ![2018-02-04 23 16 14](https://user-images.githubusercontent.com/34684487/35778434-85f0d168-0a01-11e8-836e-10d6d03a110d.png)
 
 レポート画面（テーブル表示）
