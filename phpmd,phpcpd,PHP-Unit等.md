@@ -4,7 +4,7 @@ Composerから導入
 コードのチェック
 ![2018-02-01 20 21 19](https://user-images.githubusercontent.com/34684487/35676007-890d4320-078d-11e8-9eec-a0b1d274f1ba.png)
 
-コピペのチェック
+コピペのチェック  
 ![2018-02-05 1 31 39](https://user-images.githubusercontent.com/34684487/35779666-5e030c62-0a14-11e8-9c27-b0d9b1bc406e.png)
 
 Unitテスト
