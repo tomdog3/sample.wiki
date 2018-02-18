@@ -4,7 +4,7 @@
 * [[ログイン画面|ログイン画面]]
 * [[ユーザ一覧画面|ユーザ一覧画面]]
 * [[会員登録画面|会員登録画面]]
-* [[Elasticsearchログ出力画面|Elasticsearchログ出力画面]]
+* [[レポート画面|Elasticsearchログ出力画面]]
 ---
 ### ツール
 * [[Redis_log|Redis_log]]
