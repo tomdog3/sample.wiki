@@ -13,4 +13,4 @@
 * [[Kibana|Kibana]]
 * [[phpmd,phpcpd,PHP Unit等|phpmd,phpcpd,PHP Unit等]]
 * [[nginx php fastcgi|nginx php fastcgi]]
-* [[AWS|AWS(2018/02/18追記)]]
+* [[AWS(2018/02/18追記)|AWS]]
